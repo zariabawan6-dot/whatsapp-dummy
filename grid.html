@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grid Layout with Column Span</title>
+  <style>
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+      gap: 10px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .box {
+      background-color: lightblue;
+      border: 2px solid #333;
+      padding: 20px;
+      font-size: 18px;
+    }
+
+    .wide {
+      grid-column: span 3; /* spans all 3 columns */
+      background-color: lightgreen;
+    }
+
+    /* New box that spans 2 columns */
+    .span2 {
+      grid-column: span 2;
+      background-color: lightcoral;
+    }
+    .boxe {
+        width: 20%;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 style="text-align:center; ">Grid Layout with Column Span</h2>
+
+  <div class="container">
+    <div class="box wide">Header (Spans 3 Columns)</div>
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+
+    <!-- 👇 Third row -->
+    <div class="box span2">Box 4 (Spans 2 Columns)</div>
+    <div class="boxe">Box 5 (1 Column)</div>
+
+    <div class="box wide">Footer (Spans 3 Columns)</div>
+  </div>
+
+</body>
+</html>

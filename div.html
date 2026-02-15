@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Layout Using Only Div</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+    }
+
+    .box {
+      border: 2px solid black;
+      background-color: lightblue;
+      padding: 20px;
+      margin: 5px;
+      display: inline-block;
+      width: 31%; /* each box takes about 1/3 of the line */
+      box-sizing: border-box;
+    }
+
+    .header, .footer {
+      width: 95%; /* full width */
+      background-color: lightgreen;
+    }
+
+    .wide {
+      width: 63%; /* spans 2 boxes worth */
+      background-color: lightcoral;
+    }
+    .boxes {
+        border: 2px solid black;
+      background-color: rgb(188, 230, 173);
+      padding: 20px;
+      margin: 5px;
+      display: inline-block;
+      width: 31%; /* each box takes about 1/3 of the line */
+      box-sizing: border-box;
+    }
+    .Header {
+        border: 2px solid black;
+        display: inline;
+        width: 25%;
+        height: 400px;
+    }
+    .bot {
+        border: 2px solid black;
+        display: inline-block;
+        width: 25%;
+        height: 400px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Simple Layout Using Only Divs (No Grid or Flex)</h2>
+
+  <div class="header box">Header (Full Width)</div><br>
+
+  <div class="box">Box 1</div>
+  <div class="box">Box 2</div>
+  <div class="box">Box 3</div><br>
+
+  <div class="wide box">Box 4 (Covers Two Columns)</div>
+  <div class="box">Box 5</div><br>
+  <div class="boxes">box6</div>
+  <div class="boxes">box7</div>
+  <div class="boxes">box8</div>
+
+  <div class="footer box">Footer (Full Width)</div>
+
+  <h2 class="Header">Zaryab is a chutiya</h2>
+  <div class="bot">Box13</div>
+  <div class="bot">Box14</div>
+  <div class="bot">Box15</div>
+
+</body>
+</html>

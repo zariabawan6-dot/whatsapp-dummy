@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chats - ChatApp</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark topbar">
+    <div class="container-fluid">
+      <a class="navbar-brand ms-2" href="index.html">ChatApp</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="chats.html">Chats</a></li>
+          <li class="nav-item"><a class="nav-link" href="status.html">Status</a></li>
+          <li class="nav-item"><a class="nav-link" href="communities.html">Communities</a></li>
+          <li class="nav-item"><a class="nav-link" href="calls.html">Calls</a></li>
+        </ul>
+        <a class="btn btn-outline-light btn-sm me-2" href="search.html">Search</a>
+        <a class="btn btn-light btn-sm" href="settings.html">Settings</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-3">
+    <h4 class="mb-3">Chats</h4>
+
+    <div class="chat-item mb-2 p-2 rounded" style="background:var(--glass);">
+      <a href="chat-detail.html" class="d-flex align-items-center text-light text-decoration-none">
+        <div class="chat-avatar"></div>
+        <div class="ms-3">
+          <div class="chat-name">Ali Khan</div>
+          <div class="chat-last">Hello, how are you?</div>
+        </div>
+        <div class="ms-auto chat-time">09:30</div>
+      </a>
+    </div>
+
+    <div class="chat-item mb-2 p-2 rounded" style="background:var(--glass);">
+      <a href="chat-detail.html" class="d-flex align-items-center text-light text-decoration-none">
+        <div class="chat-avatar"></div>
+        <div class="ms-3">
+          <div class="chat-name">Sara</div>
+          <div class="chat-last">Okay, see you!</div>
+        </div>
+        <div class="ms-auto chat-time">Yesterday</div>
+      </a>
+    </div>
+
+    <div class="chat-item mb-2 p-2 rounded" style="background:var(--glass);">
+      <a href="chat-detail.html" class="d-flex align-items-center text-light text-decoration-none">
+        <div class="chat-avatar"></div>
+        <div class="ms-3">
+          <div class="chat-name">Study Group</div>
+          <div class="chat-last">Meeting at 5 PM</div>
+        </div>
+        <div class="ms-auto chat-time">Monday</div>
+      </a>
+    </div>
+  </div>
+
+  <footer class="text-center mt-4 mb-3">
+    <small style="color:var(--muted);">© ChatApp</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

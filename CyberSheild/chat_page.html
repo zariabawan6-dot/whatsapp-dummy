@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body{
+            background:#f0f2f5;
+        }
+        .chat-box{
+            height:80vh;
+            overflow-y:auto;
+            padding:15px;
+        }
+        .message{
+            max-width:60%;
+            padding:10px;
+            border-radius:10px;
+            margin-bottom:10px;
+        }
+        .sent{
+            background:#d1fcd3;
+            margin-left:auto;
+        }
+        .received{
+            background:white;
+            margin-right:auto;
+        }
+        .message-input{
+            position:fixed;
+            bottom:0;
+            width:100%;
+            background:white;
+            padding:10px;
+            border-top:1px solid #ddd;
+        }
+        .message-input input{
+            width:80%;
+            padding:8px;
+        }
+        .message-input button{
+            padding:8px 15px;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">User 1</a>
+  </div>
+</nav>
+
+<div class="chat-box container">
+    <div class="message received">Hello! How are you?</div>
+    <div class="message sent">I am good. You?</div>
+    <div class="message received">All good. What’s new?</div>
+    <div class="message sent">Working on a project.</div>
+</div>
+
+<div class="message-input">
+    <input type="text" placeholder="Type a message...">
+    <button class="btn btn-success">Send</button>
+</div>
+
+</body>
+</html>

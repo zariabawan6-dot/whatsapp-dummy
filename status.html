@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Status</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+    .status-item img {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid var(--accent);
+    }
+    .status-item {
+      text-align: center;
+      margin: 10px;
+      background: var(--card);
+      padding: 10px;
+      border-radius: 10px;
+      color: rgb(224, 216, 216);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+ 
+    .status-name {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 5px;
+    }
+    h5, h6 {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body style="background: var(--bg-dark); color: #e6eef0;">
+
+<nav class="navbar navbar-expand-lg navbar-dark topbar">
+    <div class="container-fluid">
+      <a class="navbar-brand ms-2" href="index.html">ChatApp</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="chat.html">Chats</a></li>
+          <li class="nav-item"><a class="nav-link active" href="status.html">Status</a></li>
+          <li class="nav-item"><a class="nav-link" href="communities.html">Communities</a></li>
+          <li class="nav-item"><a class="nav-link" href="calls.html">Calls</a></li>
+          <li class="nav-item"><a class="nav-link" href="group.html">Groups</a></li>
+        </ul>
+        <a class="btn btn-outline-light btn-sm me-2" href="search.html">Search</a>
+        <a class="btn btn-light btn-sm" href="settings.html">Settings</a>
+      </div>
+    </div>
+  </nav>
+
+<div class="container mt-3">
+    <h5 style="color: white;font-size: 20px; margin-left:15px;">My Status</h5>
+    <div class="d-flex">
+        <div class="status-item">
+            <img src="assests/trio.jpg">
+            <div class="status-name">Trio</div>
+        </div>
+        <a href="story_upload.html" class="text-decoration-none">
+        <div class="status-item">
+            <img src="assests/add.png">
+            <div class="status-name">Add to story</div>
+        </div>
+      </a>
+    </div>
+
+    <h6 class="mt-4" style="color:white;font-size: 20px; margin-left:15px;">Recent Updates</h6>
+    <div class="d-flex flex-wrap">
+        <div class="status-item">
+            <img src="assests/user0.jpeg">
+            <div class="status-name">Syed Shaheer</div>
+        </div>
+        <div class="status-item">
+            <img src="assests/user1.jpeg">
+            <div class="status-name">Zaryab Awan</div>
+        </div>
+        <div class="status-item">
+            <img src="assests/user2.jpeg">
+            <div class="status-name">Zaid Ibraheem</div>
+        </div>
+    </div>
+</div>
+  <footer class="text-center mt-4 mb-3">
+    <small style="color:var(--muted);">© ChatApp</small>
+  </footer>
+
+</body>
+</html>

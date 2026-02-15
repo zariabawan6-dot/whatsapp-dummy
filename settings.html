@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Settings</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background: var(--bg-dark);
+            color: #e6eef0;
+        }
+
+        .navbar {
+            background: linear-gradient(90deg, var(--panel), #0d2a22);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .navbar-brand {
+            color: #ffffff !important;
+            font-weight: 600;
+        }
+
+        .profile-section {
+            text-align: center;
+            padding: 40px 0 30px;
+            background: var(--panel);
+            border-radius: 10px;
+            margin: 30px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+
+        .profile-section img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent);
+        }
+
+        .profile-section h5 {
+            margin-top: 12px;
+            font-weight: 600;
+        }
+
+        .profile-section p {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .setting-item {
+            background: var(--panel);
+            padding: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            font-size: 16px;
+            color: #e6eef0;
+            border-radius: 6px;
+            margin-bottom: 8px;
+            transition: background 0.2s ease, border 0.2s ease;
+        }
+
+        .setting-item:hover {
+            background: rgba(37,211,102,0.08);
+            border-color: rgba(37,211,102,0.3);
+            cursor: pointer;
+        }
+
+        .text-danger {
+            color: #ff6b6b !important;
+        }
+
+        .text-danger:hover {
+            background: rgba(255,107,107,0.08);
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="chat.html">ChatApp
+    <span style="color: var(--accent); margin-left: 20px;">Settings</span>
+    </a>
+  </div>
+</nav>
+
+<div class="container">
+
+    <div class="profile-section">
+        <img src="assests/trio.jpg" alt="Profile Picture">
+        <h5>Trio</h5>
+        <p>Hey there! I am using ChatApp</p>
+    </div>
+
+    <div class="setting-item">Account</div>
+    <div class="setting-item">Privacy</div>
+    <div class="setting-item">Notifications</div>
+    <div class="setting-item">Chat Backup</div>
+    <div class="setting-item">Help & Support</div>
+    <div class="setting-item text-danger">Logout</div>
+
+</div>
+
+</body>
+</html>

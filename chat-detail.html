@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chat - Zaid</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-dark topbar">
+    <div class="container-fluid">
+      <a class="navbar-brand ms-2" href="chat.html">← Back</a>
+      <div class="text-light">Zaid</div>
+      <div></div>
+    </div>
+  </nav>
+
+  <div class="container-fluid" style="height:calc(100vh - 120px); overflow-y:auto; padding:10px;">
+    
+    <div class="d-flex mb-3">
+      <div class="p-2 rounded" style="background:var(--glass); max-width:60%;">
+        Hello Zaid!
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-end mb-3">
+      <div class="p-2 rounded" style="background:var(--accent); color:#000; max-width:60%;">
+        Hi, how are you?
+      </div>
+    </div>
+
+    <div class="d-flex mb-3">
+      <div class="p-2 rounded" style="background:var(--glass); max-width:60%;">
+        I'm good, meeting at 6?
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-end mb-3">
+      <div class="p-2 rounded" style="background:var(--accent); color:#000; max-width:60%;">
+        Sure, see you then.
+      </div>
+    </div>
+
+  </div>
+
+  <div class="container-fluid p-2" style="background:var(--panel); position:fixed; bottom:0;">
+    <div class="d-flex">
+      <input type="text" class="form-control" placeholder="Type a message">
+      <button class="btn btn-success ms-2">Send</button>
+    </div>
+  </div>
+
+</body>
+</html>
